@@ -1,4 +1,4 @@
-﻿-- Ejecutar en una instancia sin la base inventario.
+
 use master;
 go
 create database inventario;
