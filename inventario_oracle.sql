@@ -1,4 +1,4 @@
--- Ejecutar con F5 en un esquema vacio de Oracle. Archivo UTF-8.
+
 set define off
 set sqlblanklines on
 create table categorias (
